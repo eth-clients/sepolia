@@ -65,6 +65,7 @@ The `--sepolia` cross-client proof-of-authority testnet configuration. Sepolia r
   - https://learnweb3.io/faucets/sepolia (LearnWeb3's free faucet)
   - https://infura.io/faucet
   - https://unitap.app/gastap
+  - https://verifyfaucet.yuna75.workers.dev (VerifyFaucet: 0.0001 ETH per 24h, no login, no mainnet balance required, free; anti-abuse: proof-of-work + captcha rounds + per-address/IP limits)
 - Open RPC Endpoints:
   - https://rpc.sepolia.online
   - https://www.sepoliarpc.space
